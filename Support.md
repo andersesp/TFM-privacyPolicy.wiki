@@ -1,0 +1,1 @@
+For support send mail til damstredet.development@gmail.com
